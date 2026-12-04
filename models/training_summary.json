@@ -1,0 +1,40 @@
+{
+  "models": {
+    "multinomial_nb": {
+      "model": "multinomial_nb",
+      "alpha": 0.05,
+      "cv_5fold_spam_f1": 0.9278554578536736,
+      "val_metrics": {
+        "accuracy": 0.9896640826873385,
+        "spam_precision": 0.989010989010989,
+        "spam_recall": 0.9278350515463918,
+        "spam_f1": 0.9574468085106383
+      }
+    },
+    "logistic_regression": {
+      "model": "logistic_regression",
+      "C": 5.0,
+      "class_weight": "balanced",
+      "cv_5fold_spam_f1": 0.9217266277278103,
+      "val_metrics": {
+        "accuracy": 0.9832041343669251,
+        "spam_precision": 0.9468085106382979,
+        "spam_recall": 0.9175257731958762,
+        "spam_f1": 0.9319371727748691
+      }
+    },
+    "linear_svm": {
+      "model": "linear_svm",
+      "C": 0.25,
+      "class_weight": "balanced",
+      "cv_5fold_spam_f1": 0.9190606820080504,
+      "val_metrics": {
+        "accuracy": 0.9832041343669251,
+        "spam_precision": 0.9468085106382979,
+        "spam_recall": 0.9175257731958762,
+        "spam_f1": 0.9319371727748691
+      }
+    }
+  },
+  "selected_best_model": "multinomial_nb"
+}

@@ -1,0 +1,105 @@
+{
+  "selected_model": "multinomial_nb",
+  "test_samples": 774,
+  "selected_model_test_metrics": {
+    "accuracy": 0.9806201550387597,
+    "spam_precision": 0.9655172413793104,
+    "spam_recall": 0.875,
+    "spam_f1": 0.9180327868852459,
+    "confusion_matrix": {
+      "tn": 675,
+      "fp": 3,
+      "fn": 12,
+      "tp": 84,
+      "matrix_2x2": [
+        [
+          675,
+          3
+        ],
+        [
+          12,
+          84
+        ]
+      ]
+    }
+  },
+  "quality_gate": {
+    "passed": true,
+    "thresholds": {
+      "min_accuracy": 0.97,
+      "min_spam_f1": 0.9
+    },
+    "checks": {
+      "accuracy_ok": true,
+      "spam_f1_ok": true
+    }
+  },
+  "all_models_test_comparison": {
+    "multinomial_nb": {
+      "accuracy": 0.9806201550387597,
+      "spam_precision": 0.9655172413793104,
+      "spam_recall": 0.875,
+      "spam_f1": 0.9180327868852459,
+      "confusion_matrix": {
+        "tn": 675,
+        "fp": 3,
+        "fn": 12,
+        "tp": 84,
+        "matrix_2x2": [
+          [
+            675,
+            3
+          ],
+          [
+            12,
+            84
+          ]
+        ]
+      }
+    },
+    "logistic_regression": {
+      "accuracy": 0.9780361757105943,
+      "spam_precision": 0.9072164948453608,
+      "spam_recall": 0.9166666666666666,
+      "spam_f1": 0.9119170984455959,
+      "confusion_matrix": {
+        "tn": 669,
+        "fp": 9,
+        "fn": 8,
+        "tp": 88,
+        "matrix_2x2": [
+          [
+            669,
+            9
+          ],
+          [
+            8,
+            88
+          ]
+        ]
+      }
+    },
+    "linear_svm": {
+      "accuracy": 0.979328165374677,
+      "spam_precision": 0.9166666666666666,
+      "spam_recall": 0.9166666666666666,
+      "spam_f1": 0.9166666666666666,
+      "confusion_matrix": {
+        "tn": 670,
+        "fp": 8,
+        "fn": 8,
+        "tp": 88,
+        "matrix_2x2": [
+          [
+            670,
+            8
+          ],
+          [
+            8,
+            88
+          ]
+        ]
+      }
+    }
+  }
+}
