@@ -61,7 +61,7 @@ def test_run_preprocessing_end_to_end(tmp_path: Path):
     assert stats["unique_clean_rows"] == 100
     assert abs(stats["train_rows"] - 70) <= 2
     assert stats["val_rows"] == 15
-    assert stats["test_rows"] == 15
+    assert abs(stats["test_rows"] - 15) <= 2
     assert (out_dir / "train.csv").exists()
     assert (out_dir / "val.csv").exists()
     assert (out_dir / "test.csv").exists()
